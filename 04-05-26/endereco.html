@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Endereço</title>
+</head>
+    <body>
+        <button  id="btn">Incrementar</button>
+        <div id="container"></div>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+        <script>
+            let contador = 0;
+
+            $("#btn").click(incrementar);
+
+            function incrementar() {
+                contador++;
+
+                let p = $("<p></p>")
+                p.text("Adicionando texto dinâmico: " + contador);
+                $("#container").append(p);
+            }
+        </script>
+    </body>
+</html>
